@@ -80,7 +80,7 @@ draft: false
 
 ---
 
-## 🖥️ **Windows PC Specifications – Custom Build**
+## 🖥️ **Server PC Specifications – Custom Build**
 
 🛠️ **Case**: Gamdias Aura GC1 Elite Mesh RGB Mid-Tower ATX  
 ⚡ **Power Supply**: XPG Kyber **850W** 🔌 80+ Gold
@@ -259,10 +259,8 @@ draft: false
   - **Ethernet**: **Realtek** Semiconductor Co., Ltd. **RTL8125** 2.5GbE Controller (rev 0c)
   - 🛜 **Wi-Fi**: **Realtek** Semiconductor Co., Ltd. **RTL8922AE** 802.11be PCIe Wireless Network Adapter (rev 01)
   - **Bluetooth**: IMC Networks Bluetooth Radio (USB, `13d3:3617`)
-- **Windows PC**
+- **Server PC**
   - **Ethernet**: **Realtek** 1GbE Controller (Onboard)
-  - 🛜 **USB Wi-Fi**: **TP-Link** 802.11ac NIC (**TP-Link** WLAN Adapter **Archer T3U Plus** AC1300)
-  - **USB Bluetooth**: **Realtek** Semiconductor Corp. Bluetooth 5.4 Radio (**GAROGYI** Long-Distance Bluetooth 5.4 Pro Max Adapter with Dual Antennas)
 
 🎥 **Capture & Streaming**
 - 🎥 **3× Capture Cards**: **MacroSilicon USB Video Capture** (Budget USB HDMI)
