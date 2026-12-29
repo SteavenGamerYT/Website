@@ -1,7 +1,7 @@
 ---
 title: "The Complete Hardware Inventory: Desktops, Laptops & Setup"
 
-date: 2026-10-18
+date: 2026-12-29
 url: /pc-specs/
 image: images/ai-pc.jpg
 categories:
@@ -37,6 +37,8 @@ draft: false
 🎛️ **PCIe Cards**  
 - 🔌 **USB Controller**: **Renesas Electronics USB 3.0** (`TISHRIC PCIE 1X To 7 USB Interface 3.0 Multiplier HUB Expansion Card Pci Express Slot 1x to 16x USB For Miner Mining`)  
 - Connected to x1 PCIe slot
+- 🔌 **USB Controller**: **Renesas Electronics USB 3.0** (`TISHRIC PCIE 1X To 7 USB Interface 3.0 Multiplier HUB Expansion Card Pci Express Slot 1x to 16x USB For Miner Mining`)  
+- Connected to x1 PCIe slot
 - 🔌 **NZXT Internal USB Hub 3 - AC-IUSBH-M3-4**
 - ↔️ **USB Internal to External PCIe Adapter** / **MEIRIYFA 2 Pack USB 2.0 9 Pin Male to 9 Pin Female Internal Motherboard Header Cable 50cm**
 - ↔️ **EZDIY-FAB USB 2.0 Internal Header (9-Pin) to USB 3.1/3.2 Type-C (20-Pin)**
@@ -66,21 +68,17 @@ draft: false
 - **Cooling**: `Thermalright HR10 2280 PRO SSD Heatsink`  
 
 💾 **SATA SSD**
-- ⚡ **WD Green 240GB (240GB)** – **Entry-Level SSD** **WDS240G2G0A**
-- 📂 **Mount Point**: `/` & `/home`  
+- ⚡ **Samsung 870 EVO (500GB)** – **Entry-Level SSD**  
+- 📂 **Drive Letter**: `/mnt/ssd`  
 
 🌀 **Hard Drives (HDDs)**  
 - 🏎️ **Western Digital WD10EZEX (1TB)** – **7200RPM SATA PC HDD**  
 - 📂 **Mount Point**: `/mnt/hdd` 
-- 🏎️ **Western Digital WD44PURZ (4TB)** – **5400RPM SATA PC HDD**  
-- 📂 **Mount Point**: `/mnt/hdd2`   
-- 💤 **Western Digital My Passport 2627 (4TB)** – **5400RPM USB 2.0 HDD**  
-- 📂 **Mount Point**: `/mnt/hdd4`  
 
 🖥️ **Operating System**  
 - **OS**: 🐧 SteavenLinux (⚡ CachyOS)
 
-https://pcpartpicker.com/list/LX2dqd
+https://pcpartpicker.com/user/omarhanykasban/saved/Pjy7pg
 
 
 ## 🖥️ **WINDOWS PC Specifications – Custom Build**  
@@ -106,13 +104,15 @@ https://pcpartpicker.com/list/LX2dqd
 💿 **Storage Setup**  
 📀 **NVMe SSDs**:  
 - 🚀 **Intel 660p 512GB** – PCIe 3.0 **Entry-Level NVMe**  
-- 📂 **Mount Point**: `D:`  
+- 📂 **Mount Point**: `/` + `/home`  
 
-💾 **SATA SSD**
-- ⚡ **Samsung 870 EVO (500GB)** – **Entry-Level SSD**  
-- 📂 **Drive Letter**: `C:`  
-- ⚡ **Hikvision SSD C100 (120GB)** – **Entry-Level SSD** **PN: HS-SSD-C100/120G**
-- 📂 **Mount Point**: `E:`
+💾 **Hard Drives (HDDs)**
+- 🏎️ **Western Digital WD44PURZ (4TB)** – **5400RPM SATA PC HDD**  
+- 📂 **Mount Point**: `/mnt/hdd`   
+- 💤 **Western Digital My Passport 2627 (4TB)** – **5400RPM USB 2.0 HDD**  
+- 📂 **Mount Point**: `/mnt/hdd2`  
+- 💤 **Seagate Exos 7E8 / Enterprise Capacity (1TB)** – **5400RPM SATA PC HDD**  
+- 📂 **Mount Point**: `/mnt/hdd3`  
 
 🌀 **Case Fans & Airflow**  
 - 🌬️ **6x Thermalright TL-C12C-S 120mm fans**
@@ -127,9 +127,9 @@ https://pcpartpicker.com/list/LX2dqd
 - **🌈 Antec sata powered ARGB controller**
 
 🖥️ **Operating System**  
-- **OS**: 🪟 Windows 11 IoT Enterprise LTSC 2024 (🪟 24H2)
+- **OS**: 🐧 SteavenLinux (⚡ CachyOS)
 
-https://pcpartpicker.com/list/VxbQyF
+https://pcpartpicker.com/user/omarhanykasban/saved/ncY7pg
 
 
 
@@ -164,15 +164,9 @@ https://pcpartpicker.com/list/VxbQyF
 - 🚀 **SK Hynix BC711 (512GB)** - **Dell OEM NVMe**  
 - 📂 **Mount Point**: `/` + `/home` + `D:` + `E:`
 - **Cooling**: `TISHIRIC M2 2230 Copper SSD Heat Sink`
-- 🚀 **Intel 660p (512GB)** - **Entry-Level NVMe**  
-- 📂 **Mount Point**: `/mnt/nvme` + `F:`
-- 🚀 **Crucial P2 (500GB)** - **Entry-Level NVMe**  
-- **Cooling**: `ENVISAOC M.2 2280 Copper Heatsink`  
-- 📂 **Mount Point**: `/mnt/windows11` + `C:` 
 
 🖥️ **Operating System**  
-- **SK Hynix BC711**: 🐧 SteavenLinux (⚡ CachyOS)
-- **Crucial P2**: 🪟 Windows 11 IoT Enterprise LTSC 2024 (🪟 24H2)
+- **OS**: 🐧 SteavenLinux (⚡ CachyOS)
 
 - 🖱️ **Mouse**: **SINOWEALTH Wired Gaming Mouse** (T-DRAGGER **T-TGM203**)  
 - 🖱️ **Mousepad**: **AUKEY KM-P3** (Gaming XXL) 🏁  
