@@ -17,6 +17,7 @@ tags:
   - Laptop
   - Gaming
   - College
+  - Server
 draft: false
 ---
 <!--more-->
