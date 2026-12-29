@@ -357,7 +357,7 @@
         width: 22px;
         top: -44px;
         left: calc(50% - 11px);
-        border: 4px solid lighten(desaturate(adjust-hue($primary-color, -1), 15.98), 28.82);
+        border: 4px solid color.adjust($primary-color, $hue: -1deg, $saturation: -15.98%, $lightness: 28.82%);
         background-color: $primary-color;
         border-radius: 50px;
         z-index: 2;
@@ -370,7 +370,7 @@
           width: 22px;
           bottom: 25px;
           right: -92px;
-          border: 4px solid lighten(desaturate(adjust-hue($primary-color, -1), 15.98), 28.82);
+          border: 4px solid color.adjust($primary-color, $hue: -1deg, $saturation: -15.98%, $lightness: 28.82%);
           background-color: $primary-color;
           border-radius: 50px;
           z-index: 2;
@@ -407,7 +407,7 @@
       height: 35px;
       width: 35px;
       line-height: 35px;
-      background-color: lighten(desaturate(adjust-hue($primary-color, -1), 15.98), 28.82);
+      background-color: color.adjust($primary-color, $hue: -1deg, $saturation: -15.98%, $lightness: 28.82%);
       color: $primary-color;
       border-radius: 50%;
       text-align: center;
@@ -466,7 +466,7 @@
     }
 
     thead {
-      background: darken($color: $light, $amount: 2);
+      background: color.adjust($light, $lightness: -2%);
     }
 
     tbody {
