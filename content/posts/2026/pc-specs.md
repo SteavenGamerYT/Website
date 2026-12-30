@@ -176,24 +176,24 @@ draft: false
 
 ---
 
-## 💻 **College Laptop Specifications – 🛡️ HP ProBook x360 435 G8 Notebook PC (SBKPFV3)**
+## 💻 **College Laptop Specifications – 🛡️ HP OmniBook 5 Flip 14 (14-km0009ne)**
 
-⚡ **Power Supply**: **HP Barrel Jack 20V 65W Power Brick**
+⚡ **Power Supply**: **HP 65W USB-C GaN Power Adapter**
 
-🛡️ **Motherboard**: **SBKPFV3**  
-⚙️ **CPU**: AMD Ryzen™ **7 PRO 5850U** (8C/16T)
+🛡️ **Motherboard**: **HP 8F04** (v94.26)  
+⚙️ **CPU**: 🔵 **Intel Core Ultra 7 355** (8C/8T)
 
 🎮 **Graphics Card**
-- 🔴 **Integrated GPU**: **AMD Radeon Vega Graphics**
+- 🔵 **Integrated GPU**: **Intel Graphics** (Panther Lake / Xe3)
 
 🛜 **Wireless**
-- **Wi-Fi Card**: **RTL8822CE**
-  - Wi-Fi 5
-  - Bluetooth 5.0
+- **Wi-Fi Card**: **RTL8922AE-VS** (`10ec:892b`)
+  - Wi-Fi 7
+  - Bluetooth 5.4
 
 🧠 **Memory / RAM**
-- 🟢 **16GB** + **8GB**
-- 📈 **Total**: **24GB (3200MT/s CL22, 1.20V)**
+- 🟢 **16GB LPDDR5x** (On-board / Soldered)
+- 📈 **Total**: **16GB (8533MT/s)**
 
 🌀 **Fans & Airflow**
 - 🌬️ **1× Laptop Fan**
@@ -202,9 +202,81 @@ draft: false
 💿 **Storage Setup**
 
 📀 **NVMe SSDs**
-- 🚀 **Samsung MZVLQ512HALU-000H1 (512GB)** – **HP OEM NVMe**
+- 🚀 **SanDisk PC SN5100S (512GB)** (`SDFPNSM-512G-1006`) – PCIe 4.0 **OEM NVMe**
   - 📂 **Mount Point**: `/` & `/home`
-  - ❄️ **Cooling**: `0.3mm Ultra Thin Graphene Copper Foil Heatsink`
+
+🖥️ **Operating System**
+- **OS**: 🐧 SteavenLinux (⚡ CachyOS)
+
+---
+
+## 💻 **Media Laptop Specifications – 🛡️ ASUS VivoBook Flip 14 (TP470EA)**
+
+⚡ **Power Supply**: **ASUS Barrel Jack 19V 65W Power Brick**
+
+🛡️ **Motherboard**: **TP470EA**  
+⚙️ **CPU**: 🔵 **Intel Core i7-1165G7** (4C/8T)
+
+🎮 **Graphics Card**
+- 🔵 **Integrated GPU**: **Intel Iris Xe Graphics**
+
+🛜 **Wireless**
+- **Wi-Fi Card**: **Intel AX201**
+  - Wi-Fi 6
+  - Bluetooth 5.2
+
+🧠 **Memory / RAM**
+- 🟢 **8GB LPDDR4X** (On-board / Soldered)
+- 📈 **Total**: **8GB (4266MT/s)**
+
+🌀 **Fans & Airflow**
+- 🌬️ **1× Laptop Fan**
+  - 1 CPU
+
+💿 **Storage Setup**
+
+📀 **NVMe SSDs**
+- 🚀 **SK Hynix BC711 (512GB)** – PCIe 3.0 **OEM NVMe**
+  - 📂 **Mount Point**: `/` & `/home`
+
+🖥️ **Operating System**
+- **OS**: 🐧 SteavenLinux (⚡ CachyOS)
+
+---
+
+## 💻 **DIY Steam Machine Specifications – 🛡️ Dell G15 5510 (2021)** 🎮🔥
+
+⚡ **Power Supply**: **Dell 19.5V 240W Power Brick**
+
+🛡️ **Motherboard**: **Dell 0H0F1D** (A00)  
+⚙️ **CPU**: 🔵 **Intel Core i7-10870H** (8C/16T) ⚡
+
+🎮 **Graphics Card**
+- 🔵 **Integrated GPU**: **Intel UHD Graphics**
+- 🟢 **Dedicated GPU**: **NVIDIA GeForce RTX 3060 Laptop GPU** (6GB GDDR6)
+
+🛜 **Wireless & Networking**
+- **Internal Wi-Fi Card**: **RTL8822CE**
+  - Wi-Fi 5
+  - Bluetooth 5.0
+- **USB Wi-Fi Adapter**: **TP-Link 802.11ac NIC** (`2357:0138`, RTL8822BU)
+- **USB Bluetooth Adapter**: **Realtek Bluetooth 5.4 Radio** (`0bda:a728`)
+- **Ethernet**: **Realtek Killer E2600** 1GbE Controller
+
+🧠 **Memory / RAM**
+- 🟢 **16GB** + **8GB**
+- 📈 **Total**: **24GB (DDR4, 2933MT/s)**
+
+🌀 **Fans & Airflow**
+- 🌬️ **2× Laptop Fans**
+  - 1 CPU
+  - 1 GPU
+
+💿 **Storage Setup**
+
+📀 **NVMe SSDs**
+- 🚀 **Intel 660p (512GB)** (`INTEL SSDPEKNW512G8`) – PCIe 3.0 **Entry-Level NVMe**
+  - 📂 **Mount Point**: `/` & `/home`
 
 🖥️ **Operating System**
 - **OS**: 🐧 SteavenLinux (⚡ CachyOS)
@@ -233,8 +305,8 @@ draft: false
   - **Size**: **900 × 400 × 4mm**
 
 🎮 **Gaming Accessories**
-- 🎮 **Gamepad 1**: **8BitDo Ultimate 2.4G Controller**
-- 🎮 **Gamepad 2**: **Fantech EOS Pro II Series**
+- 🎮 **Gamepad 1**: **Fantech EOS Pro II Series**
+- 🎮 **Gamepad 2**: **8BitDo Ultimate 2.4G Controller**
 
 🔊 **Audio & Sound**
 - 🔉 **Speakers**: **Redragon Orchestra RGB GS811** 🔥🌈
@@ -250,21 +322,43 @@ draft: false
   - 🦾 **Arm**: **TARION** Overhead Tripod Mount Articulating Arm
 
 🛜 **Networking**
-- **Main Router**: **TP-Link Archer AX10** (Wi-Fi 6 Wireless Router)
-- **Secondary Router**: **TP-Link Archer AX12** (Wi-Fi 6 Wireless Router)
-- **3rd Router**: **TP-Link TL-WR940N V4/V5** (450Mbps Wireless N Router)
+
+📡 **Routers, Extenders & Switches**
+- 🌐 **Main Router**: **TP-Link Archer AX10** (Wi-Fi 6 Wireless Router)
+- 🌐 **Secondary Router**: **TP-Link Archer AX12** (Wi-Fi 6 Wireless Router)
+- 🌐 **3rd Router**: **TP-Link TL-WR940N V4/V5** (450Mbps Wireless N Router)
 - 📶 **Range Extender**: **TP-Link RE315** (AC1200 Wi-Fi Range Extender)
-- **Ethernet Switch 1**: **D-Link DGS-1005A** 5-Port Gigabit Unmanaged Switch
-- **Ethernet Switch 2**: **Tenda SG105** 5-Port Gigabit Unmanaged Switch
-- **Linux PC**
+- 🔀 **Ethernet Switch 1**: **D-Link DGS-1005A** 5-Port Gigabit Unmanaged Switch
+- 🔀 **Ethernet Switch 2**: **Tenda SG105** 5-Port Gigabit Unmanaged Switch
+
+🔌 **Device Network Interfaces**
+- 🖥️ **Linux PC**
   - **Ethernet**: **Realtek** Semiconductor Co., Ltd. **RTL8125** 2.5GbE Controller (rev 0c)
-  - 🛜 **Wi-Fi**: **Realtek** Semiconductor Co., Ltd. **RTL8922AE** 802.11be PCIe Wireless Network Adapter (rev 01)
-  - **Bluetooth**: IMC Networks Bluetooth Radio (USB, `13d3:3617`)
-- **Server PC**
+  - 🛜 **Wi-Fi**: **Realtek** Semiconductor Co., Ltd. **RTL8922AE** 802.11be PCIe Wireless Network Adapter (Wi-Fi 7, rev 01)
+  - 🔵 **Bluetooth**: IMC Networks Bluetooth Radio (Bluetooth 5.4, USB, `13d3:3617`)
+- 🖥️ **Server PC**
   - **Ethernet**: **Realtek** 1GbE Controller (Onboard)
+- 💻 **Gaming Laptop** (`ASUS ROG Strix G512LI`)
+  - 🛜 **Wi-Fi**: **Intel AX201** (Wi-Fi 6)
+  - 🔵 **Bluetooth**: **Intel AX201** (Bluetooth 5.2)
+- 💻 **College Laptop** (`HP OmniBook 5 Flip 14 14-km0009ne`)
+  - 🛜 **Wi-Fi**: **Realtek RTL8922AE-VS** (Wi-Fi 7, `10ec:892b`)
+  - 🔵 **Bluetooth**: **Realtek RTL8922AE-VS** (Bluetooth 5.4)
+- 💻 **Media Laptop** (`ASUS VivoBook Flip 14 TP470EA`)
+  - 🛜 **Wi-Fi**: **Intel AX201** (Wi-Fi 6)
+  - 🔵 **Bluetooth**: **Intel AX201** (Bluetooth 5.2)
+- 💻 **DIY Steam Machine** (`Dell G15 5510`)
+  - **Ethernet**: **Realtek Killer E2600** 1GbE Controller
+  - 🛜 **Internal Wi-Fi & Bluetooth**: **Realtek RTL8822CE** (Wi-Fi 5 / Bluetooth 5.0)
+  - 🛜 **USB Wi-Fi**: **TP-Link 802.11ac NIC** (`2357:0138`, RTL8822BU)
+  - 🔵 **USB Bluetooth**: **Realtek Bluetooth 5.4 Radio** (`0bda:a728`)
 
 🎥 **Capture & Streaming**
 - 🎥 **3× Capture Cards**: **MacroSilicon USB Video Capture** (Budget USB HDMI)
+
+💾 **External Storage**
+- 🔌 **Samsung MZVLQ512HALU-000H1 (512GB)** – **HP OEM NVMe** *(External USB via **Realtek RTL9210B-CG** Enclosure)*
+- 🔌 **Crucial P2 (500GB)** (`CT500P2SSD8`) – PCIe 3.0 **Entry-Level NVMe** *(External USB via **Realtek RTL9210B-CG** Enclosure)*
 
 📦 **Other**
 - **USB Audio Card**: **Generalplus Technology Inc. USB Audio Device** (Generic USB Audio Card)
